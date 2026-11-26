@@ -1,20 +1,3 @@
-"""
-Image -> Turtle Drawing + Synced Song Lyrics (song suruvat pasunach chalto,
-lyrics drawing chalu astanach update hotaat)
-----------------------------------------------------------------------
-  1) Drawing SURU vhaychya aadhich MP3 song play hoto.
-  2) Song chya khali lyrics synced (time-matched) dakhwlya jaatat -
-     drawing chalu asataanahi sync hot rahtat (.txt/.lrc file vaaparun).
-  3) 'L' key dabalyaavar lyrics chi LANGUAGE change hote.
-  4) 'F' key dabalyaavar lyrics cha FONT change hoto.
-
-REQUIREMENTS:
-    pip install opencv-python numpy pygame
-
-Usage:
-    python image_to_turtle_with_song.py path/to/image.jpg
-"""
-
 import sys
 import re
 from pathlib import Path
